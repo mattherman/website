@@ -1,0 +1,32 @@
+---
+layout: post
+title:  "Thoughts on \"Good Work\""
+date:   2026-12-09 15:29:00 -0500
+categories: [books]
+tags: []
+---
+
+I've been reading the book "Good Work" by E.F. Schumacher. I was introduced to it by [this video](https://www.youtube.com/watch?v=FX3ZCK3n1_0) which includes some quotes from the book in addition to a healthy dose of hand tool woodworking.
+ 
+I haven't finished the book yet, but have enjoyed it so far. It is focused on technology and industrialism and the impact that has on the work we do and how, and the subsequent effect on the people doing the work. It resonates a lot with me in this new world of agentic coding and shares a lot of themes with "The Unsettling of America" by Wendell Berry that I read [recently](./2026-12-09-unsettling-of-america.markdown).
+ 
+If you want to read it, it's available for free in various archived forms with some transcription errors. Here are some quotes from the book/video:
+ 
+> Modern industrial society is immensely complicated, immensely involved, making immense claims on man's time and attention. This, I think, must be accounted its greatest evil. Paradoxical as it may seem, modern industrial society, in spite of an incredible proliferation of labor-saving devices, has not given people more time to devote to their all-important spiritual tasks; it has made it exceedingly difficult for anyone, except the most determined, to find any time whatever for these tasks.
+
+> Its proudest achievement is labor-saving, whereby labor is stamped with a mark of undesirability.
+
+Berry hits on this previous idea as well - what happens to people when you convince them that the work they do each day is something undesirable and to be eliminated?
+ 
+> The modern industrial system has a built-in tendency to grow. It cannot really work unless it is growing. The word "stability" has been struck from its dictionary and replaced by "stagnation". It is growth for the sake of growing. No one even inquires after its final shape. There is none. There is no saturation point.
+Who, it may be asked, calls the tune? Fundamentally, the technologist. Whatever becomes technologically possible within certain economic limits must be done. Society must adapt itself to it. The question of whether or not it does any good is ruled out on the specious argument no one knows anyhow what is good or evil. Wholesome or unwholesome. Worthy of man or unworthy.
+
+The latter half rings true for me when it comes to AI. Every advance, at whatever cost, is treated as inevitable. So you think AI has a >10% chance of wiping out humanity? Whoopsie, too bad there's nothing we could possibly do to stop it.
+ 
+It sounds like "Good Work" is a continuation of ideas from Schumacher's more well-known book, "Small is Beautiful", which I haven't read. From what I can tell it is focused on the idea that we should pursue "small" technology that is fit to the purposes of a community rather than forever chasing bigger things. It should be understandable, maintainable, and useful locally.
+ 
+Side note: If you're interested in more woodworking videos, some channels I've really enjoyed are [Eoin Reardon](https://www.youtube.com/@EoinReardon), [Rex Krueger](https://www.youtube.com/@RexKrueger), and [Shoyan Japanese Carpenter](https://www.youtube.com/@ShoyanJapaneseCarpenter).
+
+To end with some positivity - in a section of the book where he is proposing that we begin creating small technologies to show people that a different approach is possible (i.e., "be the change we want to see in the world"):
+
+> So I certainly never feel discouraged. I can't myself raise the winds that might blow us, or this ship, into a better world. But I can at least put up the sail so that, when the wind comes, I can catch it.
